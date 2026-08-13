@@ -191,8 +191,6 @@ nav a:hover {
     display: grid;
     
     grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-    /* display: flex;
-    justify-content: space-around; */
     padding: 15px;
     gap: 15px;
 }
@@ -242,8 +240,8 @@ nav a:hover {
 }
 
 #all-projects {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    display: flex;
+    justify-content: space-around;
     flex-wrap: wrap;
     padding: 15px;
     gap: 15px;
