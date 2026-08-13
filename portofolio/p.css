@@ -1,0 +1,373 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(to bottom, #0F172A, #1E3A8A);
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    margin-top: 30px;
+    color: white;
+}
+
+/* Navbar */
+
+nav{
+    height: 80px;
+    width: 100%;
+    background-color: #38bdf8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    margin-top: 20px;
+    
+}
+
+.nav-list{
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    gap: 40px;
+}
+
+.logo-2 {
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+
+.logo-2 img {
+    height: 120px;
+    width: auto;
+    object-fit: contain;    
+}
+
+
+
+nav a {
+    text-decoration: none;
+    color: #e0e1dd;
+}
+
+nav a:hover {
+    color: #033e58;
+}
+
+
+/* Hero Section */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+}
+
+.content {
+    width: 55%;
+}
+
+#intro-h1 {
+    font-size: 45px;
+    color: #CBD5E1;
+}
+
+#intro-h2 {
+    font-size: 55px;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+#intro-p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #CBD5E1;
+}
+
+#intro-2-a {
+    text-decoration: none;
+    background: #38bdf8;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    
+}
+
+#intro-2-a:hover {
+    background-color: #60A5FA;
+    transform: translateY(-20px);
+}
+
+.hero > img {
+    width: 300px;
+    height: auto;
+}
+
+
+/* About Me Section */
+
+#aboutme {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#aboutme h1 {
+    height: 80px;
+    width: 180px;
+    background-color: #38bdf8;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+#aboutme h2 {
+    height: 50px;
+    width: 150px;
+    background-color: #38bdf8;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+#aboutme p {
+    background-color: #0F172A;
+    color: white;
+    min-height: 150px;
+    width: 900px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin-left: 10px;
+}
+
+
+/* Skills Section */
+
+#mean-h {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+#mean-h h2 {
+    height: 80px;
+    width: 180px;
+    background-color: #38bdf8;
+    color: white;
+    display: flex;
+    font-size: 35px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+#skill-box {
+    display: grid;
+    
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    /* display: flex;
+    justify-content: space-around; */
+    padding: 15px;
+    gap: 15px;
+}
+
+#skill-box h2 {
+    height: 100px;
+    width: 150px;
+    background-color: #0F172A;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    margin-left: 50px;
+}
+
+#skill-box h2:hover {
+    transform: translateY(-20px);
+    background-color: #38bdf8;
+}
+
+#skill-box h2 {
+    transition: transform 0.5s ease;
+}
+
+
+/* Projects Section */
+
+#project-mean {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+#project-mean h2 {
+    height: 80px;
+    width: 180px;
+    background-color: #38bdf8;
+    color: white;
+    display: flex;
+    font-size: 35px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+#all-projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    flex-wrap: wrap;
+    padding: 15px;
+    gap: 15px;
+}
+
+
+
+.project {
+    height: 200px;
+    width: 250px;
+    background-color: #0F172A;
+    color: white;
+    border-radius: 20px;
+}
+
+.project h3 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    font-size: 30px;
+}
+
+.project a{
+    text-decoration: none;
+    background: #38bdf8;
+    color: white;
+    font-size: 20px;
+    width: 110px;
+    height: 60px;
+    border-radius: 8px;
+    margin-left: 10px;
+    border: none;
+    outline: none;
+}
+
+.project a:hover{
+    background-color: #60A5FA;
+}
+
+.project p {
+    margin-left: 10px;
+}
+
+.project:hover {
+    transform: scale(1.10);
+}
+
+.project {
+    transition: transform 0.7s ease;
+}
+
+
+/* Contact Section */
+
+#contact-me {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+#contact-me h2 {
+    height: 80px;
+    width: 180px;
+    background-color: #38bdf8;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-top: 100px;
+    margin-bottom: 70px;
+}
+
+#contact-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+input,
+textarea {
+    display: flex;
+    justify-content: center;
+    background-color: #0F172A;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    height: 100px;
+    width: 70%;
+    margin-left: 50px;
+    border: none;
+    outline: none;
+    padding: 15px;
+    font-size: 20px;
+    font-family: Arial;
+}
+
+button {
+    text-decoration: none;
+    background: #38bdf8;
+    color: white;
+    font-size: 28px;
+    width: 110px;
+    height: 60px;
+    border-radius: 8px;
+    margin-top: 20px;
+    margin-left: 50px;
+    border: none;
+    outline: none;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: #60A5FA;
+}
+
+
+/* Footer */
+
+.last-mess p{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    color: white;
+}
