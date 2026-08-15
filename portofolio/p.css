@@ -10,6 +10,8 @@ html {
 
 body {
     background: linear-gradient(to bottom, #0F172A, #1E3A8A);
+    height: 100%;
+    width: 100%;
 }
 
 .logo {
@@ -32,6 +34,10 @@ nav{
     padding: 0 40px;
     margin-top: 20px;
     
+}
+
+.icon-1{
+    display: none;
 }
 
 .nav-list{
@@ -96,7 +102,7 @@ nav a:hover {
     color: #CBD5E1;
 }
 
-#intro-2-a {
+.intro-2 a{
     text-decoration: none;
     background: #38bdf8;
     color: white;
@@ -105,9 +111,13 @@ nav a:hover {
     
 }
 
-#intro-2-a:hover {
+.intro-2 a:hover {
     background-color: #60A5FA;
     color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 0 #4338ca,
+    0 15px 25px 
+    rgb(99, 102, 241,.5);
     
 }
 
@@ -137,6 +147,11 @@ nav a:hover {
     margin-top: 20px;
     margin-bottom: 15px;
 }
+
+#aboutme h1:hover{
+    box-shadow: 0 0 0 10px rgb(16, 185, 129, 0.3);
+}
+
 
 #aboutme h2 {
     height: 50px;
@@ -186,6 +201,10 @@ nav a:hover {
     border-radius: 10px;
     margin-top: 20px;
     margin-bottom: 15px;
+}
+
+#mean-h h2:hover{
+    box-shadow: 0 0 0 10px rgb(16, 185, 129, 0.3);
 }
 
 #skill-box {
@@ -239,6 +258,11 @@ nav a:hover {
     margin-top: 100px;
     margin-bottom: 100px;
 }
+
+#project-mean h2:hover{
+    box-shadow: 0 0 0 10px rgb(16, 185, 129, 0.3);
+}
+
 
 #all-projects {
     display: flex;
@@ -316,6 +340,10 @@ nav a:hover {
     margin-bottom: 70px;
 }
 
+#contact-me h2:hover{
+    box-shadow: 0 0 0 10px rgb(16, 185, 129, 0.3);
+}
+
 #contact-info {
     display: flex;
     flex-direction: column;
@@ -357,7 +385,12 @@ button {
 
 button:hover {
     cursor: pointer;
-    background-color: #60A5FA;
+     background-color: #60A5FA;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 0 #4338ca,
+    0 15px 25px 
+    rgb(99, 102, 241,.5);
 }
 
 
@@ -369,4 +402,17 @@ button:hover {
     margin-top: 30px;
     margin-bottom: 30px;
     color: white;
+}
+
+/* here from we start responsive */
+
+
+@media(max-width:500px){
+    .icon-1{
+        display: block;
+    }
+
+    .nav-list{
+        display: none;
+    }
 }
