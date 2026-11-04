@@ -20,7 +20,7 @@
                 <img src="haris-logo.png" alt="haris">
             </div>
 
-            <div class="nav-list">
+            <div class="nav-list" id="navList">
                 <a href="#home">Home</a>
                 <a href="#about">About Me</a>
                 <a href="#skills">Skills</a>
@@ -71,8 +71,8 @@
 
         <div id="aboutme">
 
-            <h1>About Me</h1>
-
+                <h1>About Me</h1>
+                        
             <div>
                 <h2>Who Am I?</h2>
 
@@ -111,27 +111,46 @@
         <div id="skill-box">
 
             <div>
-                <h2>HTML</h2>
+                <h2>
+                    <i class="fa-brands fa-html5"></i>
+                    HTML 
+                </h2>
+                
             </div>
 
             <div>
-                <h2>CSS</h2>
+                <h2>
+                    <i class="fa-brands fa-css3-alt"></i>
+                    CSS</h2>
             </div>
 
             <div>
-                <h2>JavaScript</h2>
+                <h2>
+                    <i class="fa-brands fa-js"></i>
+                    JavaScript
+                </h2>
+                
             </div>
 
             <div>
-                <h2>Responsive <br>Design</h2>
+                <h2>
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    Responsive <br>Design
+                </h2>
             </div>
 
             <div>
-                <h2>Git <br>& <br>GitHub</h2>
+                <h2>
+                    <i class="fa-brands fa-git-alt"></i>
+                    Git <br>& <br>GitHub
+                </h2>
             </div>
 
             <div>
-                <h2>Basic <br> MySQL</h2>
+                <h2>
+                    <i class="fa-solid fa-database"></i>
+                    Basic <br> MySQL
+                </h2>
                 <div></div>
             </div>
 
@@ -140,7 +159,7 @@
     </section>
 
 
-    <!-- Projects Section -->
+    <!--========= Projects Section ==================-->
     <section class="projects" id="projects">
 
         <div id="project-mean">
@@ -150,7 +169,10 @@
         <div id="all-projects">
 
             <div class="project">
-                <h3>Counter App</h3>
+                <h3>
+                    <i class="fa-solid fa-plus-minus"></i>
+                    Counter App
+                </h3>
 
                 <p>
                     A simple JavaScript application that allows users
@@ -163,7 +185,11 @@
 
 
             <div class="project">
-                <h3>To Do List</h3>
+                
+                <h3>
+                    <i class="fa-solid fa-list-check"></i>
+                    To Do List
+                </h3>
 
                 <p>
                     Task manager with Local Storage.
@@ -175,8 +201,11 @@
 
 
             <div class="project">
-                <h3>Digital Clock</h3>
-
+                <h3>
+                    <i class="fa-regular fa-clock"></i>
+                    Digital Clock
+                </h3>
+                
                 <p>
                     A real-time digital clock built with HTML, CSS,
                     and JavaScript that displays the current time
@@ -199,18 +228,28 @@
             <h2>Contact Me</h2>
         </div>
 
-        <div id="contact-info">
+        <div class="contact-form">
 
-            <input type="text" placeholder="Your Name">
+            <div class="input-box">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="Your Name">
+            </div>
 
-            <input type="email" placeholder="Email">
+            <div class="input-box">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" placeholder="Email">
+            </div>
 
-            <textarea placeholder="Message" style="height: 200px;"></textarea>
+            <div class="input-box">
+                <i class="fa-solid fa-message"></i>
+                <textarea placeholder="Message"></textarea>
+            </div>
 
-        </div>
+            <button type="submit">
+            Send Message
+            <i class="fa-solid fa-paper-plane"></i>
+            </button>
 
-        <div id="btn">
-            <button>Submit</button>
         </div>
 
     </section>

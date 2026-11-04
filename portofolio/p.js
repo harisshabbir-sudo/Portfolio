@@ -6,3 +6,9 @@ button.addEventListener("click", function() {
 
 });
 
+const icon = document.querySelector(".icon-1");
+const navList = document.querySelector("#navList");
+
+icon.addEventListener("click", function() {
+    navList.classList.toggle("show");
+});
